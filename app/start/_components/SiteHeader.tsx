@@ -10,8 +10,8 @@ export function SiteHeader() {
     <header className="bg-dark">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-4">
         <Image
-          src="/images/PROSPEX logo white.svg"
-          alt="Prospex"
+          src="/images/MOMENTA logo white.svg"
+          alt="Momenta"
           width={180}
           height={40}
         />

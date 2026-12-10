@@ -35,9 +35,9 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  title: "Prospex — Melbourne electricians",
+  title: "Momenta — Melbourne electricians",
   description:
-    "Prospex builds and runs the lead system for Melbourne electricians.",
+    "Momenta builds and runs the lead system for Melbourne electricians.",
 };
 
 export default function RootLayout({

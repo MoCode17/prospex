@@ -15,7 +15,7 @@ import { TrackingScripts } from "./_components/TrackingScripts";
 import { parseLeadContext } from "./lib/lead-context";
 
 export const metadata: Metadata = {
-  title: "Local Domination System for Electricians | Prospex",
+  title: "Local Domination System for Electricians | Momenta",
   description:
     "$30,000 in quote requests in your first 30 days or we keep working free. Google Ads, a page built to book jobs, 2-minute text-backs and missed-call answering. One electrician per region.",
   // Paid-traffic funnel page reached only after the GHL questionnaire — it
