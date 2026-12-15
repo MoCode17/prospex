@@ -15,7 +15,7 @@ export function CtaButton({
   return (
     <a
       href="#book"
-      className={`inline-flex min-h-14 items-center justify-center rounded-md bg-lime px-8 py-4 text-center font-display text-lg font-bold text-dark transition-colors hover:bg-white ${className}`}
+      className={`inline-flex min-h-14 items-center justify-center rounded-md bg-cobalt px-8 py-4 text-center font-display text-lg font-bold text-white transition-colors hover:bg-cobalt-deep ${className}`}
     >
       {children}
     </a>

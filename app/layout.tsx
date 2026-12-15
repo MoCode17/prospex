@@ -1,43 +1,26 @@
 import type { Metadata } from "next";
-import { Anton, IBM_Plex_Sans, Space_Grotesk, Oswald } from "next/font/google";
+import { Inter, Inter_Tight } from "next/font/google";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+// Inter Tight: headlines, proof numbers and the logo wordmark. Inter: body and UI.
+const interTight = Inter_Tight({
+  variable: "--font-inter-tight",
   subsets: ["latin"],
-  weight: ["500", "700"],
+  weight: ["600", "700"],
   display: "swap",
 });
 
-const ibmPlexSans = IBM_Plex_Sans({
-  variable: "--font-ibm-plex-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   display: "swap",
 });
 
-// Anton is only used for proof numbers, all of which sit below the fold.
-// Skipping the preload keeps it out of the critical path.
-const anton = Anton({
-  variable: "--font-anton",
-  subsets: ["latin"],
-  weight: ["400"],
-  display: "swap",
-  preload: false,
-});
-
-const oswald = Oswald({
-  variable: "--font-oswald",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  preload: false,
-});
-
 export const metadata: Metadata = {
-  title: "Prospex — Melbourne electricians",
+  title: "Momenta — Melbourne electricians",
   description:
-    "Prospex builds and runs the lead system for Melbourne electricians.",
+    "Momenta builds and runs the lead system for Melbourne electricians.",
 };
 
 export default function RootLayout({
@@ -53,7 +36,7 @@ export default function RootLayout({
     // resolved to nothing and all four families fell back to system-ui.
     <html
       lang="en-AU"
-      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${anton.variable} ${oswald.variable}`}
+      className={`${interTight.variable} ${inter.variable}`}
     >
       <body className="antialiased">{children}</body>
     </html>

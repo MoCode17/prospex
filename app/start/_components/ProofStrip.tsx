@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { usePrefersReducedMotion } from "../lib/use-prefers-reduced-motion";
 
 /*
-  MARKET DATA, NOT PROSPEX RESULTS. Prospex has no live campaign to cite yet,
+  MARKET DATA, NOT MOMENTA RESULTS. Momenta has no live campaign to cite yet,
   so every number here is framed as industry data and labelled as such on the
   page. Do not reword these into "our clients see…" without real, trackable
   numbers to back it.
@@ -130,8 +130,8 @@ function StatItem({ stat }: { stat: Stat }) {
 
   return (
     <div ref={nodeRef} className="text-center sm:text-left">
-      {/* Anton lives here and in the guarantee headline. Nowhere else on the page. */}
-      <div className="font-stat text-5xl leading-none text-lime tabular-nums sm:text-6xl">
+      {/* The stat font (Inter Tight) lives here and in the guarantee headline. */}
+      <div className="font-stat text-5xl leading-none text-cobalt-light tabular-nums sm:text-6xl">
         {stat.prefix}
         {value}
         {stat.suffix}
@@ -159,7 +159,7 @@ export function ProofStrip() {
         </div>
 
         <p className="mt-8 text-sm text-paper/70">
-          Industry figures for the Australian trades, not Prospex client
+          Industry figures for the Australian trades, not Momenta client
           results.
         </p>
       </div>

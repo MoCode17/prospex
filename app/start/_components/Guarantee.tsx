@@ -9,8 +9,8 @@ export function Guarantee() {
     <section className="bg-dark py-16 sm:py-24">
       <div className="mx-auto max-w-3xl px-5">
         <h2 className="font-display text-3xl leading-tight font-bold text-balance text-paper sm:text-4xl">
-          {/* Anton's second and last appearance on the page — a proof number. */}
-          <span className="font-stat font-normal text-lime">$30,000</span> in
+          {/* The stat font's second and last appearance on the page — a proof number. */}
+          <span className="font-stat font-normal text-cobalt-light">$30,000</span> in
           quote requests in your first 30 days — or we keep working free until
           you get them.
         </h2>

@@ -20,7 +20,7 @@ export function TestimonialSection() {
   const isMultiple = testimonials.length > 1;
 
   return (
-    // on-paper switches the focus ring to dark — lime on paper is 1.04:1 and
+    // on-paper switches the focus ring to dark — light cobalt on paper is too faint and
     // effectively invisible. See globals.css.
     <section className="on-paper relative isolate bg-paper py-16 sm:py-24">
       {/* Same pattern and same scale as Mechanism directly above: the two light
@@ -31,8 +31,8 @@ export function TestimonialSection() {
         <h2 className="font-display text-3xl leading-tight font-bold text-balance text-dark sm:text-4xl">
           Is this working for other sparkies?
         </h2>
-        {/* The section's one violet moment. Nothing else here is violet. */}
-        <div aria-hidden="true" className="mt-5 h-1 w-12 bg-violet" />
+        {/* The section's one solid-cobalt moment. */}
+        <div aria-hidden="true" className="mt-5 h-1 w-12 bg-cobalt" />
 
         {/* Two columns only when there's something to put in the second one —
             a lone card stranded at half width looks like a load failure. */}

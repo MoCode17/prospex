@@ -65,7 +65,7 @@ function Icon({ path }: { path: string }) {
  *
  * Controls sit below the video rather than over it: an overlaid bar needs a
  * scrim to stay legible against arbitrary frames, and a scrim is a gradient,
- * which the brand rules out. On solid panel grey, lime hits 13.1:1 and
+ * which the brand rules out. On solid panel grey, light cobalt hits 6.0:1 and
  * paper/70 hits 7.4:1 with no scrim at all.
  */
 export function MechanismVideo() {
@@ -249,7 +249,7 @@ export function MechanismVideo() {
           className="absolute inset-0 flex cursor-pointer items-center justify-center"
         >
           {!isPlaying && (
-            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-dark/90 text-lime">
+            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-dark/90 text-cobalt-light">
               <svg
                 viewBox="0 0 24 24"
                 fill="currentColor"
@@ -273,7 +273,7 @@ export function MechanismVideo() {
               ends. Fill is nested so its percentage resolves against the same
               inset box. */}
           <div className="pointer-events-none absolute inset-x-2 h-1.5 overflow-hidden rounded-full bg-paper/25">
-            <div className="h-full bg-lime" style={{ width: `${progress}%` }} />
+            <div className="h-full bg-cobalt" style={{ width: `${progress}%` }} />
           </div>
           <input
             type="range"
@@ -296,7 +296,7 @@ export function MechanismVideo() {
             aria-valuetext={`${spokenTime(currentTime)} of ${spokenTime(duration)}`}
             /* No gradient fill on the track — the two-tone bar is the layered
                divs above, so this input draws nothing but its thumb. */
-            className="relative h-11 w-full cursor-pointer appearance-none bg-transparent [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-lime [&::-moz-range-track]:bg-transparent [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-lime"
+            className="relative h-11 w-full cursor-pointer appearance-none bg-transparent [&::-moz-range-thumb]:h-4 [&::-moz-range-thumb]:w-4 [&::-moz-range-thumb]:appearance-none [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-cobalt [&::-moz-range-track]:bg-transparent [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-cobalt"
           />
         </div>
 
@@ -305,14 +305,14 @@ export function MechanismVideo() {
             type="button"
             onClick={togglePlay}
             aria-label={isPlaying ? "Pause" : hasEnded ? "Replay" : "Play"}
-            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-lime"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-cobalt-light"
           >
             <Icon
               path={isPlaying ? ICON.pause : hasEnded ? ICON.replay : ICON.play}
             />
           </button>
 
-          {/* Body font, not Anton — BRAND.md reserves Anton for proof numbers. */}
+          {/* Body font, not the stat font — BRAND.md reserves it for proof numbers. */}
           <p className="font-body text-sm tabular-nums text-paper/70">
             {formatTime(currentTime)} / {formatTime(duration)}
           </p>
@@ -321,7 +321,7 @@ export function MechanismVideo() {
             <button
               type="button"
               onClick={toggleSound}
-              className="inline-flex min-h-11 items-center rounded-md px-3 font-display text-sm font-bold whitespace-nowrap text-lime"
+              className="inline-flex min-h-11 items-center rounded-md px-3 font-display text-sm font-bold whitespace-nowrap text-cobalt-light"
             >
               {isMuted ? "Enable sound" : "Mute"}
             </button>

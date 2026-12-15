@@ -14,7 +14,7 @@ export function StepFraming({ lead }: { lead: LeadContext }) {
   return (
     <section className="bg-dark pb-16 sm:pb-24">
       <div className="mx-auto max-w-5xl px-5">
-        <p className="font-display text-sm font-bold tracking-widest text-lime uppercase">
+        <p className="font-display text-sm font-bold tracking-widest text-cobalt-light uppercase">
           Step 1
         </p>
         <h2 className="mt-3 font-display text-2xl font-bold text-paper sm:text-3xl">
@@ -32,7 +32,7 @@ export function StepFraming({ lead }: { lead: LeadContext }) {
           id="book"
           className="mt-12 scroll-mt-4 border-t border-conduit/40 pt-8"
         >
-          <p className="font-display text-sm font-bold tracking-widest text-lime uppercase">
+          <p className="font-display text-sm font-bold tracking-widest text-cobalt-light uppercase">
             Step 2
           </p>
           <h2 className="mt-3 font-display text-2xl font-bold text-paper sm:text-3xl">

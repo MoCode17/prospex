@@ -18,13 +18,13 @@ export function RealProblem() {
   return (
     <section className="on-paper bg-dark py-16 sm:py-18">
       <div className="mx-auto max-w-3xl px-5">
-        <h2 className="font-oswald text-center tracking-tight text-2xl font-bold text-lime sm:text-3xl">
+        <h2 className="font-oswald text-center tracking-tight text-2xl font-bold text-cobalt-light sm:text-3xl">
           THE REAL PROBLEM
         </h2>
-        <h2 className="font-display text-center uppercase text-2xl font-bold text-lime text-paper sm:text-3xl">
+        <h2 className="font-display text-center uppercase text-2xl font-bold text-cobalt-light text-paper sm:text-3xl">
           If You&rsquo;ve Paid For Marketing And Got Nothing Back &mdash;
           <br />
-          <span className="text-lime">It Wasn&rsquo;t Your Fault.</span>
+          <span className="text-cobalt-light">It Wasn&rsquo;t Your Fault.</span>
         </h2>
 
         <p className="mt-6 text-lg leading-relaxed text-paper/80">

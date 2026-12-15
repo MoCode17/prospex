@@ -2,7 +2,7 @@
   Conduit-run background texture for the page's light sections.
 
   The motif is a conduit run on a wall — orthogonal traces, right-angle bends,
-  junction nodes — which is the same reasoning the palette runs on: lime is
+  junction nodes — which is the same reasoning the palette runs on: cobalt is
   hi-vis, dark is switchboard steel, and this is the conduit. A plain graph grid
   would have been easier and would have meant nothing. See BRAND.md.
 
