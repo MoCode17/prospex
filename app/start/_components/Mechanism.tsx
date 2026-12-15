@@ -62,21 +62,21 @@ export function Mechanism({ lead }: { lead: LeadContext }) {
             : "Here's what we build, and what it does once it's running."}
         </p>
 
-        {/* The one violet moment in this view: a single rule running the length
+        {/* The one solid-cobalt moment in this view: a single rule running the length
             of all three layers, not one per item — three would break the
-            one-violet-element rule, and a continuous line says "one system"
-            better than three separate marks. Violet as a mark, never as text:
+            one-cobalt-moment rule, and a continuous line says "one system"
+            better than three separate marks. Solid cobalt as a mark, never as small text on dark:
             it wouldn't clear AA at this size. */}
         <ol className="mt-12 space-y-10">
           {LAYERS.map((layer) => (
             <li
               key={layer.number}
-              className="bg-dark p-4 rounded-xl border-b-3 border-violet hover:-translate-y-3 transition-all ease-in-out duration-300"
+              className="bg-dark p-4 rounded-xl border-b-3 border-cobalt hover:-translate-y-3 transition-all ease-in-out duration-300"
             >
               <p className="font-display text-center text-sm font-bold tracking-widest text-paper/70 uppercase">
                 Layer {layer.number}
               </p>
-              <h3 className="mt-2 text-center font-display text-2xl font-bold text-lime">
+              <h3 className="mt-2 text-center font-display text-2xl font-bold text-cobalt-light">
                 {layer.name}
               </h3>
               {typeof layer.body === "string" ? (
@@ -84,7 +84,7 @@ export function Mechanism({ lead }: { lead: LeadContext }) {
                   {layer.body}
                 </p>
               ) : (
-                <ul className="mt-3 list-disc space-y-2 pl-5 text-base leading-relaxed text-paper/80 marker:text-lime">
+                <ul className="mt-3 list-disc space-y-2 pl-5 text-base leading-relaxed text-paper/80 marker:text-cobalt-light">
                   {layer.body.map((line) => (
                     <li key={line}>{line}</li>
                   ))}

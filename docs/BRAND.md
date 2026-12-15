@@ -4,49 +4,54 @@ Reference for anyone (human or Claude) writing copy or building UI for Momenta. 
 
 ## Logic
 
-Lime = hi-vis / electrical-hazard colouring — the world electricians already live in. Dark = powder-coated switchboard steel. Purple = an arc-flash spark, used once per section, never as a base color. This is not a generic "dark mode with an accent" choice — every color ties back to a physical thing in a sparkie's day.
+Graphite and Cobalt. Successful premium agencies mostly run a near-black or soft-white base with one bold accent, and let typography carry the rest. Graphite reads as serious and established; cobalt is the one confident colour, so it reads as energy and trust without looking cheap. Anything that isn't graphite, soft white or cobalt needs a reason.
 
 ## Palette
 
 | Token | Hex | Use |
 |---|---|---|
-| `--momenta-lime` (Live wire) | `#c1ff72` | CTAs, headline highlights, stat numbers, "live" indicators. The one color that should grab the eye. |
-| `--momenta-dark` (Breaker black) | `#14181A` | Primary dark background — hero sections, nav. |
-| `--momenta-paper` (Site paper) | `#F0F0EA` | Primary light background, body sections. Not stark white. |
-| `--momenta-violet` (Arc violet) | `#8c52ff` | Sparingly. One badge, one icon accent, one emphasis line per section — never a base color, never two uses in the same view. |
-| `--momenta-panel` (Panel grey) | `#1E2426` | Cards/panels sitting on the dark background, for subtle depth without going flat black. |
-| `--momenta-grey` (Conduit grey) | `#6B7280` | Secondary text on light backgrounds, borders, muted labels. |
+| `--momenta-dark` (Graphite) | `#121212` | Primary dark background — hero sections, nav. |
+| `--momenta-paper` (Soft white) | `#F2F2F0` | Primary light background, body sections. Not stark white. |
+| `--momenta-panel` (Panel) | `#1C1C1E` | Cards/panels sitting on graphite, for subtle depth. |
+| `--momenta-cobalt` (Cobalt) | `#3355FF` | CTA fills, progress bars, solid accents, the logo chevron. White text on it. |
+| `--momenta-cobalt-light` (Light cobalt) | `#7B93FF` | Accent text, icons and stat numbers on graphite or panel. |
+| `--momenta-cobalt-deep` (Deep cobalt) | `#2442E0` | CTA hover. |
+| `--momenta-grey` (Grey) | `#6B7280` | Borders, rules, muted labels. |
 
-Rule of thumb: if a screen has more than one violet element, cut one.
+Rule of thumb: one cobalt moment doing the work per section.
 
 ## Contrast rules (measured, not guessed)
 
-These pages get read on a phone, outdoors, in daylight. Two token pairs miss WCAG AA (4.5:1) for body text, so they have size and role limits:
+These pages get read on a phone, outdoors, in daylight.
 
 | Pair | Ratio | Rule |
 |---|---|---|
-| Lime on dark, dark on lime | 15.3:1 | Unrestricted. Use for CTAs and stat numbers. |
-| Grey on paper | 4.18:1 | Fails AA. |
-| Grey on dark | 3.81:1 | Fails AA. |
-| Grey on panel | 3.25:1 | Fails AA — the worst pair in the system. |
-| Violet on dark | 4.18:1 | Fails AA for small text. |
-| Violet on paper | 3.80:1 | Fails AA for small text. |
+| Soft white on graphite | 16.7:1 | Unrestricted. |
+| Light cobalt on graphite | 6.65:1 | Passes AA. Use for accent text and stat numbers on dark. |
+| Light cobalt on panel | 6.04:1 | Passes AA. |
+| White on cobalt | 5.41:1 | Passes AA. CTA buttons. |
+| White on deep cobalt | 7.17:1 | Passes AA. CTA hover. |
+| Cobalt on soft white | 4.82:1 | Passes AA. Accent text on light sections. |
+| Cobalt on graphite | 3.46:1 | Fails AA for small text. Fills, bars and marks only. |
+| Grey on soft white | 4.31:1 | Fails AA. |
+| Grey on graphite | 3.88:1 | Fails AA. |
+| Grey on panel | 3.52:1 | Fails AA. |
 
 So:
 
-**Conduit grey is a borders-and-rules token, not a text token.** It misses AA against all three backgrounds, and worst against the panel grey it most often sits on. For secondary and muted text use the foreground color at reduced opacity instead — `text-dark/70` on paper (6.1:1), `text-paper/70` on dark or panel (7.4:1). Same visual hierarchy, legible in daylight.
+**Grey is a borders-and-rules token, not a text token.** For secondary and muted text use the foreground colour at reduced opacity instead — `text-dark/70` on soft white, `text-paper/70` on graphite or panel.
 
-**Violet is a mark, not a label.** Neither Breaker black nor Site paper clears 4.5:1 as small text on a violet fill, so there is no small-text-on-violet badge. It earns its one-per-section moment as a rule, a border, or an icon.
+**On dark, cobalt text is light cobalt.** Solid cobalt on graphite is a fill or a mark, never small text.
 
 ## Typography
 
-**Display / headlines** — Space Grotesk, 700 weight. Slightly technical edge, earns the "missed-call answering / automated follow-up" side of the offer without reading as generic SaaS.
+**Display / headlines** — Inter Tight, 600/700. Tight, confident and modern; the same face as the logo wordmark, so the page and the mark feel like one brand.
 
-**Body / UI** — IBM Plex Sans, 400/500/600. Plain, utilitarian, reads like a work order rather than an agency pitch.
+**Body / UI** — Inter, 400/500/600. Clean and highly legible on phones.
 
-**Stat numbers (signature treatment)** — Anton, used *only* for hard proof numbers ($52k, 68 leads, 400% lift). This is the one distinctive typographic move on the page — don't extend it to eyebrows, nav, or body copy, and don't force a number into a section just to use the font.
+**Stat numbers** — Inter Tight 700, used for hard proof numbers ($52k, 68 leads, 400% lift). Don't extend the stat treatment to eyebrows, nav or body copy.
 
-Fallback stacks: `'Space Grotesk', sans-serif` / `'IBM Plex Sans', sans-serif` / `'Anton', sans-serif`.
+Fallback stacks: `'Inter Tight', sans-serif` / `'Inter', sans-serif`.
 
 ## Voice
 
@@ -59,6 +64,6 @@ Fallback stacks: `'Space Grotesk', sans-serif` / `'IBM Plex Sans', sans-serif` /
 
 ## Do / don't
 
-**Do** — one accent color doing the work per section, hard numbers in Anton, generous whitespace around the dark hero.
+**Do** — one cobalt moment doing the work per section, hard numbers in Inter Tight, generous whitespace around the graphite hero.
 
-**Don't** — gradients, drop shadows, glow/neon effects on the lime, more than one violet moment per view, stacking Anton anywhere besides proof numbers.
+**Don't** — gradients, drop shadows, glow effects on the cobalt, a second accent colour, small solid-cobalt text on graphite.

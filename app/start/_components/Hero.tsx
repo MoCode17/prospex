@@ -20,7 +20,7 @@ export function Hero() {
   return (
     <section className="bg-dark">
       <div className="mx-auto max-w-5xl px-5 pt-12 pb-16 sm:pt-20 sm:pb-24">
-        <p className="font-display text-sm font-medium tracking-widest text-lime uppercase">
+        <p className="font-display text-sm font-medium tracking-widest text-cobalt-light uppercase">
           For licensed Aussie electricians only
         </p>
 

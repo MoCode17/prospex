@@ -19,7 +19,7 @@ export function SiteHeader() {
         {contact.hasPhone ? (
           <a
             href={`tel:${contact.phoneHref}`}
-            className="inline-flex min-h-11 items-center font-display text-base font-bold text-lime"
+            className="inline-flex min-h-11 items-center font-display text-base font-bold text-cobalt-light"
           >
             {contact.phoneDisplay}
           </a>

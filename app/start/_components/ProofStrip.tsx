@@ -130,8 +130,8 @@ function StatItem({ stat }: { stat: Stat }) {
 
   return (
     <div ref={nodeRef} className="text-center sm:text-left">
-      {/* Anton lives here and in the guarantee headline. Nowhere else on the page. */}
-      <div className="font-stat text-5xl leading-none text-lime tabular-nums sm:text-6xl">
+      {/* The stat font (Inter Tight) lives here and in the guarantee headline. */}
+      <div className="font-stat text-5xl leading-none text-cobalt-light tabular-nums sm:text-6xl">
         {stat.prefix}
         {value}
         {stat.suffix}

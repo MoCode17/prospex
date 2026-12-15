@@ -2,18 +2,19 @@
 
 :root {
   /* Colors */
-  --momenta-lime: #c1ff72;    /* Lime — CTAs, highlights, stat numbers */
-  --momenta-dark: #14181A;    /* Breaker black — primary dark background */
-  --momenta-paper: #F0F0EA;   /* Site paper — primary light background */
-  --momenta-violet: #8c52ff;  /* violet — one emphasis moment per section, max */
-  --momenta-panel: #1E2426;   /* Panel grey — cards/panels on dark background */
+  --momenta-cobalt: #3355FF;        /* Cobalt — CTA fills, solid accents. White text on it (5.4:1) */
+  --momenta-cobalt-light: #7B93FF;  /* Light cobalt — accent text, icons, stat numbers on dark (6.7:1 on graphite) */
+  --momenta-cobalt-deep: #2442E0;   /* Deep cobalt — CTA hover */
+  --momenta-dark: #121212;    /* Graphite — primary dark background */
+  --momenta-paper: #F2F2F0;   /* Soft white — primary light background */
+  --momenta-panel: #1C1C1E;   /* Panel — cards/panels on dark background */
   --momenta-grey: #6B7280;    /* Conduit grey — secondary text, borders */
-  --momenta-gold: #E0A82E;    /* Rating gold — five-star rows on testimonials only. Off-palette on purpose: a review star reads as a review star, and lime would read as a Momenta accent rather than a rating. Do not reach for it anywhere else. */
+  --momenta-gold: #E0A82E;    /* Rating gold — five-star rows on testimonials only. Off-palette on purpose: a review star reads as a review star, and cobalt would read as a Momenta accent rather than a rating. Do not reach for it anywhere else. */
 
   /* Typography */
-  --font-display: 'Space Grotesk', sans-serif; /* headlines, 700 weight */
-  --font-body: 'IBM Plex Sans', sans-serif;    /* body copy, 400/500/600 */
-  --font-stat: 'Anton', sans-serif;            /* proof numbers only — do not use elsewhere */
+  --font-display: 'Inter Tight', sans-serif; /* headlines, 600/700 */
+  --font-body: 'Inter', sans-serif;          /* body copy, 400/500/600 */
+  --font-stat: 'Inter Tight', sans-serif;    /* proof numbers, 700, tabular */
 
   /* Radius (industrial, not soft) */
   --radius-sm: 4px;
